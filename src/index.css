@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+.bg1{
+  background-color:#A499F5 ;
+}
+.leaf{
+  background-color:#8BCD29 ;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.perspective {
+  perspective: 1000px;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.border{
+  border-color:  #4B37D7;
+}
+ /* "bg1":"#A499F5",
+        "leaf":"#8BCD29",
+        "border":"#4B37D7" */
